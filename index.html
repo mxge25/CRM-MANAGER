@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr Manager CRM — نظام إدارة فريق المبيعات الميداني</title>
+  <meta name="description" content="نظام متكامل لإدارة فريق المبيعات الميداني: تطبيق المندوب الأوفلاين للأندرويد، تطبيق الإدارة والمهندس، ولوحة تحكم الويب الفورية." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mr Manager CRM — إدارة المبيعات الميدانية" />
+  <meta property="og:description" content="تطبيق المندوب أوفلاين + تطبيق الإدارة والمهندس + لوحة تحكم ويب لحظية مع تتبع GPS وخرائط مصر وبطاقة عميل موحّدة ودردشة فريق خاصة." />
+  <meta property="og:image" content="assets/icon-512.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Glass Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand" aria-label="Mr Manager CRM">
+        <span class="brand__badge">
+          <img src="assets/mr-manager-logo.png" alt="Mr Manager CRM Logo" class="brand__logo" />
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Mr Manager</span>
+          <span class="brand__sub" data-i18n="brandSub">إدارة المبيعات الميدانية</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#showcase" class="nav-link" data-i18n="navShowcase">جولة في النظام</a>
+        <a href="#features" class="nav-link" data-i18n="navFeatures">المميزات</a>
+        <a href="#how-it-works" class="nav-link" data-i18n="navHow">كيف يعمل</a>
+        <a href="#download" class="nav-link" data-i18n="navDownload">التحميل</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span id="langToggleLabel">EN</span>
+        </button>
+
+        <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" class="btn btn--primary btn--sm nav-cta" data-i18n="navCta">
+          دخول لوحة التحكم
+        </a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="فتح القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer__inner">
+        <a href="#showcase" class="mobile-link" data-i18n="navShowcase">جولة في النظام</a>
+        <a href="#features" class="mobile-link" data-i18n="navFeatures">المميزات</a>
+        <a href="#how-it-works" class="mobile-link" data-i18n="navHow">كيف يعمل</a>
+        <a href="#download" class="mobile-link" data-i18n="navDownload">التحميل</a>
+        <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" class="btn btn--primary btn--block" data-i18n="navCta">
+          دخول لوحة التحكم
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Asymmetric Split Hero Section -->
+    <section class="hero">
+      <div class="hero__backdrop" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content reveal is-visible">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="heroBadge">نظام إدارة المبيعات الميدانية — أونلاين وأوفلاين</span>
+          </div>
+
+          <h1 class="hero__title" data-i18n="heroTitle">
+            أدِر فريق مبيعاتك الميداني.. <span class="text-gradient">لحظة بلحظة</span>
+          </h1>
+
+          <p class="hero__lead" data-i18n="heroLead">
+            منظومة متكاملة تربط المندوب في الميدان بالمهندس والإدارة في المكتب: تسجيل الزيارات والعملاء بدون إنترنت، تتبع حي على خرائط مصر، بطاقة عميل موحّدة، ومحادثات فريق فورية.
+          </p>
+
+          <div class="hero__ctas">
+            <a href="#download" class="btn btn--primary btn--lg btn--glow">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="heroCtaDownload">تحميل التطبيقات</span>
+            </a>
+
+            <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" class="btn btn--outline btn--lg">
+              <span data-i18n="heroCtaDashboard">فتح لوحة التحكم</span>
+              <svg class="dir-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero__pills">
+            <span class="feature-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              <span data-i18n="pillOffline">عمل أوفلاين 100%</span>
+            </span>
+            <span class="feature-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span data-i18n="pillGps">تتبع GPS وخرائط مصر</span>
+            </span>
+            <span class="feature-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+              <span data-i18n="pillChat">بطاقة عميل موحّدة وشات فريق</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Layered Hero Visual Composition -->
+        <div class="hero__visual reveal is-visible" aria-hidden="true">
+          <div class="browser-mockup">
+            <div class="browser-mockup__bar">
+              <div class="traffic-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="browser-mockup__url">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <span>admin.mr-manager.site</span>
+              </div>
+              <span class="live-badge">Live</span>
+            </div>
+
+            <div class="browser-mockup__body">
+              <aside class="dash-sidebar">
+                <div class="dash-sidebar__logo">
+                  <img src="assets/favicon.png" alt="" />
+                  <span>Mr Manager</span>
+                </div>
+                <div class="dash-nav-item is-active" data-i18n="mockNavOverview">نظرة عامة</div>
+                <div class="dash-nav-item" data-i18n="mockNavVisits">الزيارات</div>
+                <div class="dash-nav-item" data-i18n="mockNavGps">تتبع GPS</div>
+                <div class="dash-nav-item" data-i18n="mockNavTeam">الفريق</div>
+                <div class="dash-nav-item" data-i18n="mockNavProfile">البروفايل</div>
+              </aside>
+
+              <div class="dash-main">
+                <div class="dash-kpis">
+                  <div class="kpi-mini">
+                    <span class="kpi-mini__label" data-i18n="mockKpiVisits">زيارات اليوم</span>
+                    <strong class="kpi-mini__val">48</strong>
+                    <span class="kpi-mini__trend up">+18%</span>
+                  </div>
+                  <div class="kpi-mini">
+                    <span class="kpi-mini__label" data-i18n="mockKpiActive">مندوبون متصلون</span>
+                    <strong class="kpi-mini__val">12</strong>
+                    <span class="kpi-mini__trend up">GPS</span>
+                  </div>
+                  <div class="kpi-mini">
+                    <span class="kpi-mini__label" data-i18n="mockKpiOpps">فرص مفتوحة</span>
+                    <strong class="kpi-mini__val">19</strong>
+                    <span class="kpi-mini__trend">CRM</span>
+                  </div>
+                </div>
+
+                <div class="dash-map-card">
+                  <div class="dash-map-card__header">
+                    <span data-i18n="mockMapTitle">خريطة الميدان — القاهرة والجيزة</span>
+                    <span class="map-status-pill" data-i18n="mockMapHybrid">هجينة أونلاين/أوفلاين</span>
+                  </div>
+                  <div class="stylized-map">
+                    <!-- Stylized Nile + Roads SVG -->
+                    <svg class="map-svg" viewBox="0 0 360 150" fill="none">
+                      <path d="M180 0 C172 36, 195 62, 174 102 C164 122, 170 138, 166 150" stroke="#93C5FD" stroke-width="10" stroke-linecap="round" opacity="0.55"/>
+                      <path d="M20 40 Q140 20 340 58" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+                      <path d="M35 112 Q180 86 330 118" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+                      <path d="M90 12 L135 142" stroke="#E2E8F0" stroke-width="2"/>
+                      <path d="M250 10 L232 140" stroke="#E2E8F0" stroke-width="2"/>
+                    </svg>
+                    <div class="map-pin pin-1">
+                      <span class="pin-pulse"></span>
+                      <span class="pin-dot"></span>
+                      <span class="pin-tag" data-i18n="mockPin1">أحمد · المعادي</span>
+                    </div>
+                    <div class="map-pin pin-2">
+                      <span class="pin-pulse"></span>
+                      <span class="pin-dot is-emerald"></span>
+                      <span class="pin-tag" data-i18n="mockPin2">كريم · مدينة نصر</span>
+                    </div>
+                    <div class="map-pin pin-3">
+                      <span class="pin-dot is-amber"></span>
+                      <span class="pin-tag" data-i18n="mockPin3">محمود · الشيخ زايد</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="dash-visit-row">
+                  <div class="visit-avatar">ش</div>
+                  <div class="visit-info">
+                    <strong data-i18n="mockClientName">شركة النور للتوريدات</strong>
+                    <span data-i18n="mockClientMeta">فرصة بيع · عرض سعر مبدئي</span>
+                  </div>
+                  <span class="status-chip is-emerald" data-i18n="mockStatusHot">مهتم جداً</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Overlapping Floating Android Phone Frame -->
+          <div class="phone-mockup">
+            <div class="phone-mockup__notch"></div>
+            <div class="phone-mockup__screen">
+              <div class="phone-header">
+                <span class="phone-header__title" data-i18n="phoneAppTitle">المندوب الميداني</span>
+                <span class="sync-badge">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span data-i18n="phoneSynced">تمت المزامنة</span>
+                </span>
+              </div>
+
+              <div class="phone-card">
+                <div class="phone-card__top">
+                  <strong data-i18n="phoneCardTitle">بطاقة العميل</strong>
+                  <span class="mini-tag" data-i18n="phoneCardFollow">متابعة 12س</span>
+                </div>
+                <p class="phone-card__sub" data-i18n="phoneCardSub">3 زيارات مسجلة · 0100••••281</p>
+                <div class="phone-actions">
+                  <span class="act-btn is-blue" data-i18n="actCall">اتصال</span>
+                  <span class="act-btn is-green" data-i18n="actWa">واتساب</span>
+                  <span class="act-btn is-navy" data-i18n="actChat">شات المهندس</span>
+                </div>
+              </div>
+
+              <div class="phone-reminder">
+                <div class="phone-reminder__icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                </div>
+                <div>
+                  <strong data-i18n="phoneRemTitle">تذكير موعد قادم</strong>
+                  <span data-i18n="phoneRemTime">بعد ساعة واحدة · تأكيد التعاقد</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Role-Based Interactive Showcase -->
+    <section class="section showcase" id="showcase">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="showcaseEyebrow">ثلاث واجهات مترابطة</span>
+          <h2 class="section-title" data-i18n="showcaseTitle">منظومة واحدة.. ثلاث تجارب متكاملة</h2>
+          <p class="section-desc" data-i18n="showcaseDesc">
+            سواء كنت في الميدان بدون شبكة أو تدير الفريق من المكتب أو من هاتفك، كل بياناتك ومحادثاتك متزامنة في نفس اللحظة.
+          </p>
+        </div>
+
+        <div class="role-tabs reveal" role="tablist" aria-label="أدوار النظام">
+          <button type="button" class="role-tab is-active" role="tab" aria-selected="true" data-role-tab="sales">
+            <span class="role-tab__icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+            </span>
+            <span data-i18n="tabSales">تطبيق المندوب</span>
+          </button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role-tab="admin">
+            <span class="role-tab__icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+            </span>
+            <span data-i18n="tabAdmin">تطبيق الإدارة والمهندس</span>
+          </button>
+          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role-tab="web">
+            <span class="role-tab__icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </span>
+            <span data-i18n="tabWeb">لوحة تحكم الويب</span>
+          </button>
+        </div>
+
+        <div class="showcase-stage reveal">
+          <!-- Panel 1: Sales Rep App -->
+          <div class="role-panel is-active" data-role-panel="sales">
+            <div class="role-panel__info">
+              <div class="pkg-pill">com.salescrm.crm_mobile</div>
+              <h3 data-i18n="salesPanelTitle">رفيق المندوب في كل زيارة ميدانية</h3>
+              <p data-i18n="salesPanelDesc">
+                مصمم للعمل السريع في الشارع والمناطق ضعيفة الشبكة. يحفظ العميل والزيارة والمرفقات محلياً ويرسلها تلقائياً عند عودة الإنترنت.
+              </p>
+              <ul class="check-list">
+                <li data-i18n="salesBullet1">تسجيل العملاء والملاحظات الصوتية والصور أوفلاين بالكامل عبر SQLite</li>
+                <li data-i18n="salesBullet2">تذكيرات محلية تلقائية قبل الموعد بـ 24 ساعة و12 ساعة وساعة واحدة</li>
+                <li data-i18n="salesBullet3">خريطة مصر هجينة تعمل أوفلاين وأونلاين مع تحديد موقع الزيارة بدقة</li>
+                <li data-i18n="salesBullet4">دردشة خاصة مع المهندس المسؤول بضغطة زر أو فتح اتصال وواتساب مباشرة</li>
+              </ul>
+              <div class="role-panel__cta">
+                <a href="#download" class="btn btn--primary" data-i18n="goDownload">انتقل للتحميل</a>
+              </div>
+            </div>
+            <div class="role-panel__visual">
+              <div class="device-stage device-stage--mobile">
+                <div class="stage-phone">
+                  <div class="stage-phone__top">
+                    <span class="stage-chip is-emerald" data-i18n="stageOfflineReady">جاهز أوفلاين</span>
+                    <span class="stage-chip">v1.0.0</span>
+                  </div>
+                  <div class="stage-card">
+                    <strong data-i18n="stageVisit1Title">مؤسسة الأمل التجارية</strong>
+                    <span data-i18n="stageVisit1Sub">مرفق صوتي (0:42) · 2 صورة موقع</span>
+                    <div class="stage-progress"><span></span></div>
+                    <small data-i18n="stageVisit1Sync">تم الحفظ محلياً وجاري المزامنة...</small>
+                  </div>
+                  <div class="stage-card is-chat">
+                    <div class="bubble is-in" data-i18n="stageChatIn">م. طارق: ممتاز، ابعتله عرض باقة الشركات</div>
+                    <div class="bubble is-out bubble--with-icon">
+                      <span data-i18n="stageChatOut">تمام يا هندسة، حطيت الموعد بكره 2م</span>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Admin & Engineer Android App -->
+          <div class="role-panel" data-role-panel="admin" hidden>
+            <div class="role-panel__info">
+              <div class="pkg-pill">com.salescrm.crm_dashboard</div>
+              <h3 data-i18n="adminPanelTitle">قوة الإدارة والمهندس من هاتفك الأندرويد</h3>
+              <p data-i18n="adminPanelDesc">
+                تابع الزيارات، راجع بطاقة العميل الموحّدة وفرص البيع، ووجّه المندوبين في دردشة خاصة مع سجل مراجعة شفاف من أي مكان.
+              </p>
+              <ul class="check-list">
+                <li data-i18n="adminBullet1">بطاقة عميل موحّدة تجمع كل سجلات نفس الرقم مع فرصة البيع والخطوة الجاية</li>
+                <li data-i18n="adminBullet2">دردشة فريق خاصة لكل عميل مع تمييز الرسائل المعدّلة وسجل المحذوف للمدير</li>
+                <li data-i18n="adminBullet3">إدارة المنتجات وحالات المتابعة وبيانات التواصل وأرقام المهندسين</li>
+                <li data-i18n="adminBullet4">إشعارات فورية واستعراض مسارات الفريق بدون الحاجة للكمبيوتر</li>
+              </ul>
+              <div class="role-panel__cta">
+                <a href="#download" class="btn btn--primary" data-i18n="goDownload">انتقل للتحميل</a>
+              </div>
+            </div>
+            <div class="role-panel__visual">
+              <div class="device-stage device-stage--admin">
+                <div class="stage-phone is-admin-theme">
+                  <div class="stage-phone__top">
+                    <span class="stage-chip is-blue" data-i18n="stageAdminRole">حساب المهندس</span>
+                    <span class="stage-chip" data-i18n="stageUnifiedCard">بطاقة موحدة</span>
+                  </div>
+                  <div class="stage-card">
+                    <div class="opp-row">
+                      <strong data-i18n="stageOppTitle">مجمع الفتح الصناعي</strong>
+                      <span class="status-chip is-emerald" data-i18n="stageOppStage">مرحلة التفاوض</span>
+                    </div>
+                    <p class="opp-next" data-i18n="stageOppNext">الخطوة الجاية: زيارة معاينة فنية الخميس</p>
+                  </div>
+                  <div class="stage-card is-chat">
+                    <div class="bubble is-out" data-i18n="stageAdminMsg1">تم تعديل الموعد للساعة 4 مساءً <em class="edited-tag">(معدلة)</em></div>
+                    <div class="bubble is-deleted">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
+                      <span data-i18n="stageAdminMsg2">رسالة محذوفة من المندوب (ظاهرة للمراجعة)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: Web Dashboard -->
+          <div class="role-panel" data-role-panel="web" hidden>
+            <div class="role-panel__info">
+              <div class="pkg-pill">https://admin.mr-manager.site</div>
+              <h3 data-i18n="webPanelTitle">مركز قيادة متكامل على المتصفح</h3>
+              <p data-i18n="webPanelDesc">
+                واجهة ويب سريعة على Chrome وأجهزة المكتب لمتابعة الأداء لحظياً عبر WebSocket، وإدارة حسابات الفريق، وخريطة الـ GPS الحية.
+              </p>
+              <ul class="check-list">
+                <li data-i18n="webBullet1">متابعة الخريطة الحية ونقاط تواجد المندوبين وتقارير الزيارات بالوقت الفعلي</li>
+                <li data-i18n="webBullet2">إدارة كاملة لحسابات المندوبين والمهندسين وصلاحيات الدخول</li>
+                <li data-i18n="webBullet3">ربط أرقام المهندسين في البروفايل لتوجيه دردشات الفريق بسهولة</li>
+                <li data-i18n="webBullet4">يعمل مباشرة عبر HTTPS محمي على خادمك الخاص بدون تثبيت إضافي</li>
+              </ul>
+              <div class="role-panel__cta">
+                <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" class="btn btn--primary" data-i18n="openWebNow">فتح لوحة التحكم الآن</a>
+              </div>
+            </div>
+            <div class="role-panel__visual">
+              <div class="device-stage device-stage--web">
+                <div class="web-preview-window">
+                  <div class="web-preview-window__top">
+                    <span></span><span></span><span></span>
+                    <div class="url-pill">admin.mr-manager.site</div>
+                  </div>
+                  <div class="web-preview-grid">
+                    <div class="web-stat-box">
+                      <span data-i18n="webStat1Label">معدل إغلاق الزيارات</span>
+                      <strong>74.5%</strong>
+                    </div>
+                    <div class="web-stat-box">
+                      <span data-i18n="webStat2Label">تحديث WebSocket</span>
+                      <strong class="is-emerald" data-i18n="webStat2Val">متصل الآن</strong>
+                    </div>
+                    <div class="web-chart-bars" aria-hidden="true">
+                      <span style="height:45%"></span>
+                      <span style="height:68%"></span>
+                      <span style="height:55%"></span>
+                      <span style="height:86%"></span>
+                      <span style="height:72%"></span>
+                      <span style="height:95%"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6-Card Asymmetric Bento Grid -->
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="featEyebrow">قدرات حقيقية</span>
+          <h2 class="section-title" data-i18n="featTitle">مصمم للعمل الميداني الحقيقي</h2>
+          <p class="section-desc" data-i18n="featDesc">كل ميزة مبنية لحل تحدي فعلي يواجه فرق المبيعات والهندسة على الأرض.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1 (Wide) -->
+          <article class="bento-card bento-card--wide reveal">
+            <div class="bento-card__badge" data-i18n="bento1Tag">Offline-First</div>
+            <h3 data-i18n="bento1Title">العمل الأوفلاين الذكي والمزامنة التلقائية</h3>
+            <p data-i18n="bento1Desc">لا تفقد أي عميل أو زيارة بسبب انقطاع الشبكة. يُحفظ كل سجل ومرفق في قاعدة بيانات محلية على الهاتف وتتم المزامنة صامتة فور عودة الاتصال.</p>
+            <div class="bento-visual-sync" aria-hidden="true">
+              <div class="sync-node">
+                <span class="node-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                </span>
+                <span data-i18n="syncLocal">حفظ محلي SQLite</span>
+              </div>
+              <div class="sync-arrow">
+                <span class="sync-pulse-line"></span>
+              </div>
+              <div class="sync-node is-done">
+                <span class="node-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                </span>
+                <span data-i18n="syncServer">مزامنة VPS فورية</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="bento-card reveal">
+            <div class="bento-icon-box is-blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <h3 data-i18n="bento2Title">خرائط مصر الهجينة وتتبع GPS</h3>
+            <p data-i18n="bento2Desc">رصد دقيق لمواقع الزيارات وتحركات الفريق على خرائط سريعة تدعم وضع الأوفلاين والأونلاين مع PostGIS.</p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="bento-card reveal">
+            <div class="bento-icon-box is-emerald">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"></rect><line x1="7" y1="9" x2="17" y2="9"></line><line x1="7" y1="13" x2="13" y2="13"></line></svg>
+            </div>
+            <h3 data-i18n="bento3Title">بطاقة العميل الموحّدة وفرص البيع</h3>
+            <p data-i18n="bento3Desc">تجمع كل زيارات نفس رقم العميل للمندوب المسجّل في ملف واحد يعرض فرصة البيع والخطوة القادمة بوضوح.</p>
+          </article>
+
+          <!-- Card 4 (Wide) -->
+          <article class="bento-card bento-card--wide reveal">
+            <div class="bento-card__badge is-emerald" data-i18n="bento4Tag">Team Chat</div>
+            <h3 data-i18n="bento4Title">دردشة فريق خاصة وشفافة</h3>
+            <p data-i18n="bento4Desc">قناة تواصل مباشرة بين المندوب والمهندس مع أزرار اتصال وواتساب سريعة، وتمييز الرسائل المعدّلة، وإبقاء رسالة المندوب المحذوفة ظاهرة للإدارة للمراجعة.</p>
+            <div class="bento-chat-preview" aria-hidden="true">
+              <span class="chat-pill">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span data-i18n="bentoCallBtn">اتصال مباشر</span>
+              </span>
+              <span class="chat-pill is-green">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                <span data-i18n="bentoWaBtn">فتح واتساب</span>
+              </span>
+              <span class="chat-pill is-muted">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"></path></svg>
+                <span data-i18n="bentoEditTag">علامة تعديل</span>
+              </span>
+              <span class="chat-pill is-muted">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                <span data-i18n="bentoAuditTag">سجل مراجعة الإدارة</span>
+              </span>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="bento-card reveal">
+            <div class="bento-icon-box is-amber">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+            </div>
+            <h3 data-i18n="bento5Title">تذكيرات متابعة ذكية</h3>
+            <p data-i18n="bento5Desc">جدولة تنبيهات محلية تلقائية على هاتف المندوب قبل كل موعد بـ 24 ساعة و12 ساعة وساعة واحدة لضمان عدم ضياع أي متابعة.</p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="bento-card reveal">
+            <div class="bento-icon-box is-navy">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h3 data-i18n="bento6Title">استضافة خاصة وآمنة</h3>
+            <p data-i18n="bento6Desc">بيانات شركتك وعملائك محفوظة بالكامل على خادمك الخاص (Fastify + PostgreSQL + HTTPS) بعيداً عن أي قيود خارجية.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step How It Works -->
+    <section class="section steps-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="howEyebrow">البداية في دقائق</span>
+          <h2 class="section-title" data-i18n="howTitle">كيف تبدأ العمل على النظام؟</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step1Title">حمّل التطبيق أو افتح الداشبورد</h3>
+            <p data-i18n="step1Desc">نزّل تطبيق المندوب أو تطبيق الإدارة للأندرويد من الأسفل، أو ادخل مباشرة على لوحة تحكم الويب من Chrome.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step2Title">سجّل الدخول وابدأ فوراً</h3>
+            <p data-i18n="step2Desc">استخدم بيانات حسابك المنشأة من لوحة الإدارة؛ وسيبدأ التطبيق بالمزامنة وجدولة التنبيهات تلقائياً.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">03</span>
+            <h3 data-i18n="step3Title">تابع الفريق وتواصل لحظياً</h3>
+            <p data-i18n="step3Desc">تصل الزيارات والملاحظات والخريطة إلى الإدارة فورياً عبر WebSocket مع تواصل مستمر عبر دردشة الفريق.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Centerpiece Dark Download Hub -->
+    <section class="section download-section" id="download">
+      <div class="container">
+        <div class="download-hub reveal">
+          <div class="download-hub__glow" aria-hidden="true"></div>
+
+          <div class="download-hub__header">
+            <span class="hub-eyebrow" data-i18n="dlEyebrow">روابط التحميل المباشرة</span>
+            <h2 class="hub-title" data-i18n="dlTitle">مركز التحميل والوصول السريع</h2>
+            <p class="hub-desc" data-i18n="dlDesc">
+              اختر النسخة المناسبة لدورك في الفريق. ملفات الأندرويد بصيغة APK جاهزة للتثبيت المباشر، ولوحة الويب تعمل فوراً من أي متصفح.
+            </p>
+          </div>
+
+          <div class="download-cards">
+            <!-- Card 1: Sales Rep APK -->
+            <article class="dl-card">
+              <div class="dl-card__top">
+                <span class="dl-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                </span>
+                <span class="dl-meta">v1.0.0 · ~69 MB</span>
+              </div>
+              <h3 data-i18n="dlSalesTitle">تطبيق المندوب (Android)</h3>
+              <code class="dl-pkg">com.salescrm.crm_mobile</code>
+              <ul class="dl-list">
+                <li data-i18n="dlSalesF1">تسجيل العملاء والزيارات أوفلاين 100%</li>
+                <li data-i18n="dlSalesF2">خرائط مصر الهجينة وتحديد الموقع</li>
+                <li data-i18n="dlSalesF3">تنبيهات المواعيد 24 / 12 / 1 ساعة</li>
+                <li data-i18n="dlSalesF4">شات مباشر مع المهندس واتصال وواتساب</li>
+              </ul>
+              <a href="https://github.com/mxge25/mr-manager-site/releases/latest/download/mr-manager-sales.apk" class="btn btn--primary btn--block">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span data-i18n="dlSalesBtn">تحميل APK المندوب</span>
+              </a>
+            </article>
+
+            <!-- Card 2: Admin & Engineer APK (Featured) -->
+            <article class="dl-card dl-card--featured">
+              <div class="dl-card__top">
+                <span class="dl-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                </span>
+                <span class="dl-meta">v1.0.0 · ~59 MB</span>
+              </div>
+              <h3 data-i18n="dlAdminTitle">تطبيق الإدارة والمهندس (Android)</h3>
+              <code class="dl-pkg">com.salescrm.crm_dashboard</code>
+              <ul class="dl-list">
+                <li data-i18n="dlAdminF1">متابعة المندوبين والزيارات من الموبايل</li>
+                <li data-i18n="dlAdminF2">بطاقة العميل الموحّدة وفرص البيع</li>
+                <li data-i18n="dlAdminF3">إدارة المنتجات والحالات والفريق</li>
+                <li data-i18n="dlAdminF4">دردشة فريق مع سجل المراجعة للمدير</li>
+              </ul>
+              <a href="https://github.com/mxge25/mr-manager-site/releases/latest/download/mr-manager-admin.apk" class="btn btn--glow-white btn--block">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span data-i18n="dlAdminBtn">تحميل APK الإدارة</span>
+              </a>
+            </article>
+
+            <!-- Card 3: Web Dashboard -->
+            <article class="dl-card dl-card--emerald">
+              <div class="dl-card__top">
+                <span class="dl-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                </span>
+                <span class="dl-meta" data-i18n="dlWebMeta">Chrome / أي متصفح</span>
+              </div>
+              <h3 data-i18n="dlWebTitle">لوحة تحكم الويب</h3>
+              <code class="dl-pkg">admin.mr-manager.site</code>
+              <ul class="dl-list">
+                <li data-i18n="dlWebF1">شاشة كاملة للتحليلات والخريطة الحية</li>
+                <li data-i18n="dlWebF2">إدارة المستخدمين وأرقام المهندسين</li>
+                <li data-i18n="dlWebF3">تحديثات لحظية فورية عبر WebSocket</li>
+                <li data-i18n="dlWebF4">تعمل مباشرة بدون تحميل أو تثبيت</li>
+              </ul>
+              <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" class="btn btn--emerald btn--block">
+                <span data-i18n="dlWebBtn">فتح لوحة التحكم الآن</span>
+                <svg class="dir-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+              </a>
+            </article>
+          </div>
+
+          <!-- Android Install Accordion -->
+          <div class="install-accordion">
+            <button type="button" class="accordion-trigger" id="installToggle" aria-expanded="false" aria-controls="installGuide">
+              <span data-i18n="installGuideTitle">دليل التثبيت السريع على أندرويد (3 خطوات)</span>
+              <svg class="accordion-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="accordion-body" id="installGuide" hidden>
+              <div class="install-steps">
+                <div class="install-step">
+                  <span>1</span>
+                  <div>
+                    <strong data-i18n="inst1Title">حمّل ملف الـ APK المناسب</strong>
+                    <p data-i18n="inst1Desc">اختر «تطبيق المندوب» لفريق المبيعات الميداني، أو «تطبيق الإدارة» لحساب المهندس والمدير.</p>
+                  </div>
+                </div>
+                <div class="install-step">
+                  <span>2</span>
+                  <div>
+                    <strong data-i18n="inst2Title">اسمح بالتثبيت على أندرويد</strong>
+                    <p data-i18n="inst2Desc">عند فتح الملف، وافق على خيار «السماح من هذا المصدر» إذا طلب النظام ذلك ثم اضغط تثبيت.</p>
+                  </div>
+                </div>
+                <div class="install-step">
+                  <span>3</span>
+                  <div>
+                    <strong data-i18n="inst3Title">سجّل الدخول وابدأ العمل</strong>
+                    <p data-i18n="inst3Desc">أدخل اسم المستخدم وكلمة المرور المنشأة من لوحة التحكم، وفعّل أذونات الموقع والإشعارات.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Clean Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__badge is-sm">
+          <img src="assets/mr-manager-logo.png" alt="Mr Manager CRM" class="brand__logo" />
+        </span>
+        <div>
+          <strong>Mr Manager CRM</strong>
+          <p data-i18n="footerTag">نظام إدارة المبيعات الميدانية — مصمم للعمل المتواصل.</p>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <a href="#showcase" data-i18n="navShowcase">جولة في النظام</a>
+        <a href="#features" data-i18n="navFeatures">المميزات</a>
+        <a href="#download" data-i18n="navDownload">التحميل</a>
+        <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" data-i18n="navCta">دخول لوحة التحكم</a>
+      </div>
+
+      <div class="footer__copy" data-i18n="footerCopy">© 2026 Mr Manager CRM. جميع الحقوق محفوظة.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
