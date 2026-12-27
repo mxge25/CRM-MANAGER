@@ -1,83 +1,107 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-title-en="SpaceStack OS — Download the management and team app">
+<html lang="ar" dir="rtl" data-title-en="SpaceStack OS — Download the team app">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#030512" />
   <meta name="robots" content="noindex, nofollow" />
   <title>SpaceStack OS — تحميل تطبيق الإدارة والفريق</title>
-  <meta name="description" content="تطبيق SpaceStack OS للإدارة والفريق: المهام والمتابعة اليومية والموافقات والاجتماعات وأرقام العملاء. للأندرويد ونسخة ويب." />
+  <meta name="description" content="تطبيق SpaceStack OS للإدارة والفريق: المهام والمتابعة اليومية والموافقات والاجتماعات. حمّل النسخة 1.0.1 للأندرويد." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://mxge25.github.io/CRM-MANAGER/os/" />
   <meta property="og:title" content="SpaceStack OS — تطبيق الإدارة والفريق" />
-  <meta property="og:description" content="المهام والمتابعة اليومية والموافقات والاجتماعات وأرقام العملاء، على موبايلك." />
+  <meta property="og:description" content="المهام والمتابعة اليومية والموافقات والاجتماعات، على موبايلك." />
   <meta property="og:image" content="https://mxge25.github.io/CRM-MANAGER/os/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="icon.png" />
   <link rel="apple-touch-icon" href="icon.png" />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="os.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="os.css?v=2" />
 </head>
 <body>
-  <main class="page">
-    <div class="page-bar">
-      <span class="brand">SpaceStack</span>
+  <header class="top">
+    <div class="wrap bar">
+      <span class="brand"><img src="icon.png" alt="" /><span>SpaceStack OS</span></span>
       <button type="button" class="lang" id="langToggle">EN</button>
     </div>
 
-    <header class="hero">
-      <img src="emblem.png" alt="SpaceStack" width="640" height="420" />
-      <h1>SpaceStack OS</h1>
-      <p data-en="The app for management and the team · Android only">تطبيق الإدارة والفريق · أندرويد بس</p>
-      <a class="btn btn--main" href="https://github.com/mxge25/CRM-MANAGER/releases/latest/download/spacestack-os.apk" data-en="Download the app">تحميل التطبيق</a>
-      <p class="meta" data-en="Version 1.0.1 · about 63 MB">نسخة 1.0.1 · الحجم حوالي 63 ميجا</p>
-    </header>
+    <div class="wrap hero">
+      <div class="hero__text">
+        <img class="emblem" src="emblem.png" alt="" width="640" height="420" />
+        <h1 data-en="The team app">تطبيق الإدارة والفريق</h1>
+        <p class="hero__lead" data-en="Your tasks, approvals and meetings on your phone.">مهامك وموافقاتك واجتماعاتك على موبايلك.</p>
+        <a class="download" href="https://github.com/mxge25/CRM-MANAGER/releases/latest/download/spacestack-os.apk">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+          <span data-en="Download the app">حمّل التطبيق</span>
+        </a>
+        <p class="meta" data-en="Version 1.0.1 · 63 MB · Android only">نسخة 1.0.1 · 63 ميجا · أندرويد بس</p>
+      </div>
+      <div class="phone"><img src="app-hub.png" width="1080" height="2290" alt="الشاشة الرئيسية للتطبيق ببيانات تجريبية" /></div>
+    </div>
+  </header>
 
-    <section class="panel panel--note">
-      <h2 data-en="Have the old admin app?">عندك تطبيق الإدارة القديم؟</h2>
-      <p data-en="Use this one instead.">استخدم ده بداله.</p>
-      <p data-en="The phone app shows the customer numbers. To manage the customers themselves, open the “Customers” section in the web version (ask your manager for the link).">تطبيق الموبايل بيعرض أرقام العملاء. ولو عايز تدير العملاء نفسهم، افتح قسم «العملاء» في نسخة الويب (اللينك عند المدير).</p>
+  <main>
+    <section>
+      <div class="wrap">
+        <h2 data-en="What is in it">فيه إيه؟</h2>
+        <ul class="features">
+        <li><h3 data-en="Tasks">المهام</h3><p data-en="Yours and the team’s, with status, priority and due date.">مهامك ومهام الفريق، بالحالة والأولوية والميعاد.</p></li>
+        <li><h3 data-en="Daily check-in">المتابعة اليومية</h3><p data-en="What you did, what you will do, and what is blocking you.">عملت إيه، وهتعمل إيه، وإيه معطّلك.</p></li>
+        <li><h3 data-en="Approvals">الموافقات</h3><p data-en="Approve or reject with a note, and undo within 5 seconds.">توافق على الطلب أو ترفضه وتكتب ملاحظة، وعندك 5 ثواني تتراجع.</p></li>
+        <li><h3 data-en="Agenda">الأجندة</h3><p data-en="Meetings, the join link, and a reminder on your phone.">الاجتماعات ولينك الدخول، وتذكير على موبايلك.</p></li>
+        <li><h3 data-en="Customer numbers">أرقام العملاء</h3><p data-en="New customers, deals and this week’s follow-ups, read only.">العملاء الجدد والفرص ومتابعات الأسبوع، للقراءة بس.</p></li>
+        <li><h3 data-en="Works offline">من غير نت</h3><p data-en="Keep working; changes are sent when the internet returns.">كمّل شغلك، وتغييراتك تتبعت لوحدها لما النت يرجع.</p></li>
+        </ul>
+        <p class="note" data-en="Each person sees only what their role allows. Arabic and English.">كل واحد بيشوف اللي دوره يسمح بيه بس. عربي وإنجليزي.</p>
+      </div>
     </section>
 
-    <section class="panel">
-      <h2 data-en="What is in the app">فيه إيه؟</h2>
-      <ul>
-        <li data-en="Tasks: yours and the team’s, with status, priority and due date">المهام: مهامك ومهام الفريق، بالحالة والأولوية والميعاد</li>
-        <li data-en="Daily check-in: what you did, what you will do, and what is blocking you">المتابعة اليومية: عملت إيه، وهتعمل إيه، وإيه معطّلك</li>
-        <li data-en="Approvals: approve or reject a request, with a note">الموافقات: توافق على الطلب أو ترفضه، وتكتب ملاحظة</li>
-        <li data-en="Agenda: meetings, the join link and a reminder on your phone">الأجندة: الاجتماعات ولينك الدخول وتذكير على موبايلك</li>
-        <li data-en="Customer numbers: new customers, website requests, deals and this week’s follow-ups">أرقام العملاء: العملاء الجدد، وطلبات الموقع، والفرص، ومتابعات الأسبوع</li>
-        <li data-en="Works with no internet, and sends your changes when it returns">بيشتغل من غير نت، ويبعت شغلك لما النت يرجع</li>
-        <li data-en="Arabic and English">عربي وإنجليزي</li>
-      </ul>
+    <section class="screens">
+      <div class="wrap">
+        <div class="screens__row">
+          <figure><img src="app-tasks.png" width="1080" height="2290" loading="lazy" alt="شاشة المهام" /><figcaption data-en="Tasks and the daily check-in">المهام والمتابعة اليومية</figcaption></figure>
+          <figure><img src="app-approvals.png" width="1080" height="2290" loading="lazy" alt="شاشة الموافقات" /><figcaption data-en="Approvals">الموافقات</figcaption></figure>
+          <figure><img src="app-agenda.png" width="1072" height="2286" loading="lazy" alt="شاشة الأجندة" /><figcaption data-en="Agenda and meetings">الأجندة والاجتماعات</figcaption></figure>
+        </div>
+        <p class="note" data-en="Screens from the app itself, with made-up data.">صور من التطبيق نفسه ببيانات تجريبية.</p>
+      </div>
     </section>
 
-    <section class="panel">
-      <p data-en="Each person sees only what their role allows. If the phone does not reach the server for more than 7 days, the app locks until you connect.">كل واحد بيشوف اللي دوره يسمح بيه بس. ولو الموبايل ما وصلش للسيرفر أكتر من 7 أيام، التطبيق بيقفل لحد ما توصّل نت.</p>
+    <section class="steps">
+      <div class="wrap">
+        <h2 data-en="Install in 3 steps">التثبيت في 3 خطوات</h2>
+        <ol>
+        <li><h3 data-en="Download the file">نزّل الملف</h3><p data-en="Tap “Download the app” and wait until it finishes.">دوس «حمّل التطبيق» واستنى لحد ما التحميل يخلص.</p></li>
+        <li><h3 data-en="Install it">ثبّته</h3><p data-en="Open the file. If asked, turn on “Allow from this source”, go back and tap Install.">افتح الملف. لو الموبايل سألك، فعّل «السماح من هذا المصدر» وارجع دوس تثبيت.</p></li>
+        <li><h3 data-en="Sign in">سجّل الدخول</h3><p data-en="With the email and password of your account. If two-step sign-in is on, type the code from your authenticator app.">بالإيميل وكلمة السر بتوع حسابك. ولو التحقق بخطوتين شغال، اكتب الرمز من تطبيق المصادقة.</p></li>
+        </ol>
+      </div>
     </section>
 
-    <section class="panel">
-      <h2 data-en="How to install it">طريقة التثبيت</h2>
-      <ol>
-        <li>
-          <strong data-en="Download the file">نزّل الملف</strong>
-          <span data-en="Tap the download button above and wait until it finishes.">دوس على زرار التحميل اللي فوق واستنى لحد ما يخلص.</span>
-        </li>
-        <li>
-          <strong data-en="Allow installing from the browser">اسمح بالتثبيت من المتصفح</strong>
-          <span data-en="Open the file. If the phone asks, turn on “Allow from this source”, go back and tap Install.">افتح الملف. لو الموبايل سألك، فعّل «السماح من هذا المصدر» وارجع دوس تثبيت.</span>
-        </li>
-        <li>
-          <strong data-en="Sign in">سجّل الدخول</strong>
-          <span data-en="Use the email and password of the account your manager made for you. If two-step sign-in is on, type the code from your authenticator app.">ادخل بالإيميل وكلمة السر بتوع الحساب اللي المدير عملهولك. ولو التحقق بخطوتين شغال، اكتب الرمز من تطبيق المصادقة.</span>
-        </li>
-      </ol>
+    <section>
+      <div class="wrap">
+        <h2 data-en="Quick questions">أسئلة سريعة</h2>
+        <div class="faq">
+        <details><summary data-en="My phone shows a warning. What do I do?">الموبايل طلّعلي تحذير، أعمل إيه؟</summary><p data-en="Apps from outside Google Play show this. Make sure you downloaded it from this page, then allow installing from the browser. If Google Play Protect stops it, open the details and choose “Install anyway”.">ده بيظهر مع التطبيقات اللي من برّه متجر جوجل. اتأكد إنك نزّلته من الصفحة دي، وبعدين اسمح بالتثبيت من المتصفح. ولو Google Play Protect وقّفه، افتح التفاصيل واختار «تثبيت على أي حال».</p></details>
+        <details><summary data-en="I have an older version. Do I delete it?">عندي نسخة قديمة، أمسحها؟</summary><p data-en="No, install the new one over it. If the phone refuses, ask your manager before deleting anything.">لأ، ثبّت الجديدة فوقها. ولو الموبايل رفض، كلّم المدير قبل ما تمسح حاجة.</p></details>
+        <details><summary data-en="I forgot my password">نسيت كلمة السر</summary><p data-en="Ask your manager for a new one.">كلّم المدير، وهو يعملك كلمة سر جديدة.</p></details>
+        <details><summary data-en="Why did the app lock and ask for internet?">ليه التطبيق قفل وطلب النت؟</summary><p data-en="If the phone has not reached the server for more than 7 days, the app locks until you connect.">لو الموبايل ما وصلش للسيرفر أكتر من 7 أيام، التطبيق بيقفل لحد ما توصّل نت.</p></details>
+        <details><summary data-en="Where do I manage the customers?">فين إدارة العملاء نفسهم؟</summary><p data-en="The app only shows the numbers. Manage them in the “Customers” section of the web version; ask your manager for the link.">التطبيق بيعرض أرقامهم بس. الإدارة من قسم «العملاء» في نسخة الويب، واللينك عند المدير.</p></details>
+        </div>
+        <div class="again">
+        <a class="download" href="https://github.com/mxge25/CRM-MANAGER/releases/latest/download/spacestack-os.apk">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+          <span data-en="Download the app">حمّل التطبيق</span>
+        </a>
+        </div>
+      </div>
     </section>
-
-    <p class="foot">© 2026 SpaceStack</p>
   </main>
+
+  <footer>© 2026 SpaceStack</footer>
   <script src="../page-lang.js"></script>
 </body>
 </html>
