@@ -1501,7 +1501,7 @@ html[dir="ltr"] .dir-arrow {
 .download-cards {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.35rem;
   margin-bottom: 2rem;
 }
@@ -1515,6 +1515,11 @@ html[dir="ltr"] .dir-arrow {
   flex-direction: column;
   backdrop-filter: blur(8px);
   transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.dl-card .btn {
+  white-space: normal;
+  text-align: center;
 }
 
 .dl-card:hover {

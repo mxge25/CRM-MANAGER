@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mr Manager CRM — نظام إدارة فريق المبيعات الميداني</title>
-  <meta name="description" content="نظام متكامل لإدارة فريق المبيعات الميداني: تطبيق المندوب الأوفلاين للأندرويد، تطبيق الإدارة والمهندس، ولوحة تحكم الويب الفورية." />
+  <meta name="description" content="نظام متكامل لإدارة فريق المبيعات الميداني: تطبيق المندوب الأوفلاين للأندرويد، وتطبيق SpaceStack OS للإدارة والفريق." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Mr Manager CRM — إدارة المبيعات الميدانية" />
-  <meta property="og:description" content="تطبيق المندوب أوفلاين + تطبيق الإدارة والمهندس + لوحة تحكم ويب لحظية مع تتبع GPS وخرائط مصر وبطاقة عميل موحّدة ودردشة فريق خاصة." />
+  <meta property="og:description" content="تطبيق المندوب أوفلاين + SpaceStack OS للإدارة + لوحة تحكم ويب لحظية مع تتبع GPS وخرائط مصر وبطاقة عميل موحّدة ودردشة فريق خاصة." />
   <meta property="og:image" content="assets/icon-512.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
   <!-- Sticky Glass Navbar -->
@@ -48,10 +48,6 @@
           <span id="langToggleLabel">EN</span>
         </button>
 
-        <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" class="btn btn--primary btn--sm nav-cta" data-i18n="navCta">
-          دخول لوحة التحكم
-        </a>
-
         <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="فتح القائمة">
           <span></span><span></span><span></span>
         </button>
@@ -65,9 +61,6 @@
         <a href="#features" class="mobile-link" data-i18n="navFeatures">المميزات</a>
         <a href="#how-it-works" class="mobile-link" data-i18n="navHow">كيف يعمل</a>
         <a href="#download" class="mobile-link" data-i18n="navDownload">التحميل</a>
-        <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" class="btn btn--primary btn--block" data-i18n="navCta">
-          دخول لوحة التحكم
-        </a>
       </div>
     </div>
   </header>
@@ -100,14 +93,6 @@
               </svg>
               <span data-i18n="heroCtaDownload">تحميل التطبيقات</span>
             </a>
-
-            <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" class="btn btn--outline btn--lg">
-              <span data-i18n="heroCtaDashboard">فتح لوحة التحكم</span>
-              <svg class="dir-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="19" y1="12" x2="5" y2="12"></line>
-                <polyline points="12 19 5 12 12 5"></polyline>
-              </svg>
-            </a>
           </div>
 
           <div class="hero__pills">
@@ -135,7 +120,7 @@
               </div>
               <div class="browser-mockup__url">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                <span>admin.mr-manager.site</span>
+                <span>Mr Manager CRM</span>
               </div>
               <span class="live-badge">Live</span>
             </div>
@@ -259,10 +244,10 @@
     <section class="section showcase" id="showcase">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-eyebrow" data-i18n="showcaseEyebrow">ثلاث واجهات مترابطة</span>
-          <h2 class="section-title" data-i18n="showcaseTitle">منظومة واحدة.. ثلاث تجارب متكاملة</h2>
+          <span class="section-eyebrow" data-i18n="showcaseEyebrow">واجهتين مترابطتين</span>
+          <h2 class="section-title" data-i18n="showcaseTitle">منظومة واحدة.. من الميدان للمكتب</h2>
           <p class="section-desc" data-i18n="showcaseDesc">
-            سواء كنت في الميدان بدون شبكة أو تدير الفريق من المكتب أو من هاتفك، كل بياناتك ومحادثاتك متزامنة في نفس اللحظة.
+            سواء كنت في الميدان بدون شبكة أو تدير الفريق من المكتب، كل بياناتك ومحادثاتك متزامنة في نفس اللحظة.
           </p>
         </div>
 
@@ -272,12 +257,6 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
             </span>
             <span data-i18n="tabSales">تطبيق المندوب</span>
-          </button>
-          <button type="button" class="role-tab" role="tab" aria-selected="false" data-role-tab="admin">
-            <span class="role-tab__icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
-            </span>
-            <span data-i18n="tabAdmin">تطبيق الإدارة والمهندس</span>
           </button>
           <button type="button" class="role-tab" role="tab" aria-selected="false" data-role-tab="web">
             <span class="role-tab__icon" aria-hidden="true">
@@ -331,54 +310,9 @@
             </div>
           </div>
 
-          <!-- Panel 2: Admin & Engineer Android App -->
-          <div class="role-panel" data-role-panel="admin" hidden>
-            <div class="role-panel__info">
-              <div class="pkg-pill">com.salescrm.crm_dashboard</div>
-              <h3 data-i18n="adminPanelTitle">قوة الإدارة والمهندس من هاتفك الأندرويد</h3>
-              <p data-i18n="adminPanelDesc">
-                تابع الزيارات، راجع بطاقة العميل الموحّدة وفرص البيع، ووجّه المندوبين في دردشة خاصة مع سجل مراجعة شفاف من أي مكان.
-              </p>
-              <ul class="check-list">
-                <li data-i18n="adminBullet1">بطاقة عميل موحّدة تجمع كل سجلات نفس الرقم مع فرصة البيع والخطوة الجاية</li>
-                <li data-i18n="adminBullet2">دردشة فريق خاصة لكل عميل مع تمييز الرسائل المعدّلة وسجل المحذوف للمدير</li>
-                <li data-i18n="adminBullet3">إدارة المنتجات وحالات المتابعة وبيانات التواصل وأرقام المهندسين</li>
-                <li data-i18n="adminBullet4">إشعارات فورية واستعراض مسارات الفريق بدون الحاجة للكمبيوتر</li>
-              </ul>
-              <div class="role-panel__cta">
-                <a href="#download" class="btn btn--primary" data-i18n="goDownload">انتقل للتحميل</a>
-              </div>
-            </div>
-            <div class="role-panel__visual">
-              <div class="device-stage device-stage--admin">
-                <div class="stage-phone is-admin-theme">
-                  <div class="stage-phone__top">
-                    <span class="stage-chip is-blue" data-i18n="stageAdminRole">حساب المهندس</span>
-                    <span class="stage-chip" data-i18n="stageUnifiedCard">بطاقة موحدة</span>
-                  </div>
-                  <div class="stage-card">
-                    <div class="opp-row">
-                      <strong data-i18n="stageOppTitle">مجمع الفتح الصناعي</strong>
-                      <span class="status-chip is-emerald" data-i18n="stageOppStage">مرحلة التفاوض</span>
-                    </div>
-                    <p class="opp-next" data-i18n="stageOppNext">الخطوة الجاية: زيارة معاينة فنية الخميس</p>
-                  </div>
-                  <div class="stage-card is-chat">
-                    <div class="bubble is-out" data-i18n="stageAdminMsg1">تم تعديل الموعد للساعة 4 مساءً <em class="edited-tag">(معدلة)</em></div>
-                    <div class="bubble is-deleted">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
-                      <span data-i18n="stageAdminMsg2">رسالة محذوفة من المندوب (ظاهرة للمراجعة)</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
           <!-- Panel 3: Web Dashboard -->
           <div class="role-panel" data-role-panel="web" hidden>
             <div class="role-panel__info">
-              <div class="pkg-pill">https://admin.mr-manager.site</div>
               <h3 data-i18n="webPanelTitle">مركز قيادة متكامل على المتصفح</h3>
               <p data-i18n="webPanelDesc">
                 واجهة ويب سريعة على Chrome وأجهزة المكتب لمتابعة الأداء لحظياً عبر WebSocket، وإدارة حسابات الفريق، وخريطة الـ GPS الحية.
@@ -387,18 +321,15 @@
                 <li data-i18n="webBullet1">متابعة الخريطة الحية ونقاط تواجد المندوبين وتقارير الزيارات بالوقت الفعلي</li>
                 <li data-i18n="webBullet2">إدارة كاملة لحسابات المندوبين والمهندسين وصلاحيات الدخول</li>
                 <li data-i18n="webBullet3">ربط أرقام المهندسين في البروفايل لتوجيه دردشات الفريق بسهولة</li>
-                <li data-i18n="webBullet4">يعمل مباشرة عبر HTTPS محمي على خادمك الخاص بدون تثبيت إضافي</li>
+                <li data-i18n="webBullet4">يعمل مباشرة عبر HTTPS محمي بدون تثبيت إضافي</li>
               </ul>
-              <div class="role-panel__cta">
-                <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" class="btn btn--primary" data-i18n="openWebNow">فتح لوحة التحكم الآن</a>
-              </div>
             </div>
             <div class="role-panel__visual">
               <div class="device-stage device-stage--web">
                 <div class="web-preview-window">
                   <div class="web-preview-window__top">
                     <span></span><span></span><span></span>
-                    <div class="url-pill">admin.mr-manager.site</div>
+                    <div class="url-pill">Mr Manager CRM</div>
                   </div>
                   <div class="web-preview-grid">
                     <div class="web-stat-box">
@@ -455,7 +386,7 @@
                 <span class="node-icon">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
                 </span>
-                <span data-i18n="syncServer">مزامنة VPS فورية</span>
+                <span data-i18n="syncServer">مزامنة فورية</span>
               </div>
             </div>
           </article>
@@ -535,8 +466,8 @@
         <div class="steps-grid">
           <div class="step-card reveal">
             <span class="step-num">01</span>
-            <h3 data-i18n="step1Title">حمّل التطبيق أو افتح الداشبورد</h3>
-            <p data-i18n="step1Desc">نزّل تطبيق المندوب أو SpaceStack OS للإدارة من الأسفل، أو ادخل مباشرة على لوحة تحكم الويب من Chrome.</p>
+            <h3 data-i18n="step1Title">حمّل التطبيق</h3>
+            <p data-i18n="step1Desc">نزّل تطبيق المندوب أو SpaceStack OS للإدارة من الأسفل.</p>
           </div>
           <div class="step-card reveal">
             <span class="step-num">02</span>
@@ -562,7 +493,7 @@
             <span class="hub-eyebrow" data-i18n="dlEyebrow">روابط التحميل المباشرة</span>
             <h2 class="hub-title" data-i18n="dlTitle">مركز التحميل والوصول السريع</h2>
             <p class="hub-desc" data-i18n="dlDesc">
-              اختر النسخة المناسبة لدورك في الفريق. ملفات الأندرويد بصيغة APK جاهزة للتثبيت المباشر، ولوحة الويب تعمل فوراً من أي متصفح.
+              اختر النسخة المناسبة لدورك في الفريق. ملفات الأندرويد بصيغة APK جاهزة للتثبيت المباشر.
             </p>
           </div>
 
@@ -598,7 +529,7 @@
                 <span class="dl-meta">v1.0.1 · ~63 MB</span>
               </div>
               <h3 data-i18n="dlAdminTitle">SpaceStack OS — الإدارة والفريق</h3>
-              <code class="dl-pkg">os.mr-manager.site</code>
+              <code class="dl-pkg">site.mrmanager.spacestack.os</code>
               <ul class="dl-list">
                 <li data-i18n="dlAdminF1">المهام والمتابعة اليومية</li>
                 <li data-i18n="dlAdminF2">الموافقات والاجتماعات</li>
@@ -608,28 +539,6 @@
               </ul>
               <a href="os/" class="btn btn--glow-white btn--block">
                 <span data-i18n="dlAdminBtn">صفحة تحميل SpaceStack OS</span>
-              </a>
-            </article>
-
-            <!-- Card 3: Web Dashboard -->
-            <article class="dl-card dl-card--emerald">
-              <div class="dl-card__top">
-                <span class="dl-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
-                </span>
-                <span class="dl-meta" data-i18n="dlWebMeta">Chrome / أي متصفح</span>
-              </div>
-              <h3 data-i18n="dlWebTitle">لوحة تحكم الويب</h3>
-              <code class="dl-pkg">admin.mr-manager.site</code>
-              <ul class="dl-list">
-                <li data-i18n="dlWebF1">شاشة كاملة للتحليلات والخريطة الحية</li>
-                <li data-i18n="dlWebF2">إدارة المستخدمين وأرقام المهندسين</li>
-                <li data-i18n="dlWebF3">تحديثات لحظية فورية عبر WebSocket</li>
-                <li data-i18n="dlWebF4">تعمل مباشرة بدون تحميل أو تثبيت</li>
-              </ul>
-              <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" class="btn btn--emerald btn--block">
-                <span data-i18n="dlWebBtn">فتح لوحة التحكم الآن</span>
-                <svg class="dir-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
               </a>
             </article>
           </div>
@@ -690,13 +599,12 @@
         <a href="#showcase" data-i18n="navShowcase">جولة في النظام</a>
         <a href="#features" data-i18n="navFeatures">المميزات</a>
         <a href="#download" data-i18n="navDownload">التحميل</a>
-        <a href="https://admin.mr-manager.site" target="_blank" rel="noopener" data-i18n="navCta">دخول لوحة التحكم</a>
       </div>
 
       <div class="footer__copy" data-i18n="footerCopy">© 2026 Mr Manager CRM. جميع الحقوق محفوظة.</div>
     </div>
   </footer>
 
-  <script src="script.js?v=1.2.0-os"></script>
+  <script src="script.js?v=1.2.0-os2"></script>
 </body>
 </html>

@@ -2,7 +2,6 @@
 
 الصفحة التعريفية ومركز تحميل تطبيقات نظام **Mr Manager CRM** لإدارة المبيعات الميدانية.
 
-- **لوحة تحكم الويب:** https://admin.mr-manager.site
 - **رابط GitHub Pages:** https://mxge25.github.io/CRM-MANAGER/
 - **إصدارات تطبيقات Android (APK):**
   - `mr-manager-sales.apk` (`com.salescrm.crm_mobile`) — تطبيق المندوب الأوفلاين
